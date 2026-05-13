@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Items & Ingredients — Dave the Diver Strategy Guide</title>
+  <meta name="description" content="Dave the Diver items, ingredients & weapons guide: acquisition methods, uses, and recipes">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🐟</span>
+      <span>Dave the Diver Guide</span>
+    </a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="main-quest.html">Main Quest</a></li>
+      <li><a href="side-quest.html">Side Quests</a></li>
+      <li><a href="fish-guide.html">Fish Guide</a></li>
+      <li><a href="items-guide.html">Items</a></li>
+      <li><a href="restaurant.html">Restaurant</a></li>
+      <li><a href="beginner.html">Beginner</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search guides, fish, items…" autocomplete="off">
+        <div class="search-results-dropdown" id="searchDropdown"></div>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1>🔧 Items & Ingredients Guide</h1>
+    <p>Weapons, tools, ingredients, consumables, and collectibles — acquisition and usage explained</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Filter -->
+  <section class="section">
+    <h2 class="section-title">All Items</h2>
+    <div class="filter-bar">
+      <select id="filterItemType" onchange="filterItems()">
+        <option value="">📦 All Types</option>
+        <option value="Weapon">Weapon</option>
+        <option value="Tool">Tool</option>
+        <option value="Equipment">Equipment</option>
+        <option value="Ingredient">Ingredient</option>
+        <option value="Consumable">Consumable</option>
+        <option value="Quest Item">Quest Item</option>
+        <option value="Collectible">Collectible</option>
+      </select>
+      <input type="text" id="filterItemSearch" placeholder="🔍 Search item name…" oninput="filterItems()">
+    </div>
+    <div class="guide-grid" id="itemContainer">
+      <!-- JS-generated -->
+    </div>
+  </section>
+
+  <!-- Weapon Upgrade Paths -->
+  <section class="section">
+    <h2 class="section-title">⚔️ Weapon Upgrade Paths</h2>
+    <div class="card-grid cols-3">
+      <div class="card">
+        <h3 class="card-title">🔱 Harpoon Path</h3>
+        <p class="card-desc" style="line-height:2;">
+          Basic Harpoon (Lv.1) → Advanced Harpoon (Lv.2) → Harpoon Gun (Lv.3) → Max Harpoon Gun (Lv.MAX)<br>
+          <strong>Style:</strong> Balanced, works for most scenarios<br>
+          <strong>Recommended</strong> for most players
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">💉 Tranquilizer Path</h3>
+        <p class="card-desc" style="line-height:2;">
+          Tranq Gun (Lv.1) → Advanced Tranq Gun (Lv.2) → Tranq Sniper (Lv.MAX)<br>
+          <strong>Style:</strong> Safe capture of large dangerous fish<br>
+          <strong>Best for:</strong> Guide completion, specific quests
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">🕸️ Net Path</h3>
+        <p class="card-desc" style="line-height:2;">
+          Fishing Net (Lv.1) → Advanced Net (Lv.2) → Giant Net (Lv.MAX)<br>
+          <strong>Style:</strong> Bulk capture of schooling fish<br>
+          <strong>Best for:</strong> Quick ingredient farming, gold grinding
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sushi Recipes -->
+  <section class="section" id="recipes">
+    <h2 class="section-title">🍣 Sushi Recipe Collection</h2>
+    <p class="section-subtitle">15 sushi recipes with ingredients, prices, and difficulty levels</p>
+    <div class="guide-table-wrap">
+      <table class="guide-table" id="recipeContainer">
+        <thead>
+          <tr>
+            <th>Dish</th>
+            <th>Main Ingredient</th>
+            <th>Price</th>
+            <th>Popularity</th>
+            <th>Difficulty</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- JS-generated -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Ingredient Strategy -->
+  <section class="section">
+    <h2 class="section-title">📋 Optimal Menu Strategy by Stage</h2>
+    <div class="card-grid cols-2">
+      <div class="card">
+        <h3 class="card-title">🟢 Early Game (Ch.1-2)</h3>
+        <p class="card-desc">
+          <strong>Core dishes:</strong> Red Snapper Sushi, Salmon Sushi<br>
+          <strong>Ingredients needed:</strong> Red Snapper, Salmon, Sushi Rice, Soy Sauce<br>
+          <strong>Est. daily income:</strong> 2000-3000G<br>
+          <strong>Key strategy:</strong> Prioritize harpoon upgrades to reliably catch medium fish
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">🟡 Mid Game (Ch.3)</h3>
+        <p class="card-desc">
+          <strong>Core dishes:</strong> Tuna Sushi, Grouper Sashimi<br>
+          <strong>Ingredients needed:</strong> Tuna, Grouper, Wasabi, Premium Soy Sauce<br>
+          <strong>Est. daily income:</strong> 5000-8000G<br>
+          <strong>Key strategy:</strong> Hire chef Elnino to unlock advanced recipes
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">🔴 Late Game (Ch.4-5)</h3>
+        <p class="card-desc">
+          <strong>Core dishes:</strong> Pufferfish Sashimi, Anglerfish Hot Pot, Kaisendon<br>
+          <strong>Ingredients needed:</strong> Pufferfish, Anglerfish, various premium fish<br>
+          <strong>Est. daily income:</strong> 12000-20000G<br>
+          <strong>Key strategy:</strong> Farm-grown ingredients cut costs, deploy all top-tier staff
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">⭐ Gold Farming</h3>
+        <p class="card-desc">
+          <strong>Highest profit dish:</strong> Anglerfish Hot Pot (1500G/serving)<br>
+          <strong>Best value:</strong> Fatty Tuna Belly (1200G, relatively accessible)<br>
+          <strong>Steady income:</strong> Tuna Sushi (750G, abundant supply)<br>
+          <strong>Tip:</strong> Keep 2 high-profit + 1 popular + 1 steady dish on the menu
+        </p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Dave the Diver Strategy Guide | Fan-made guide, for reference only</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

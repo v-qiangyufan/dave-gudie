@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beginner Tutorial — Dave the Diver Strategy Guide</title>
+  <meta name="description" content="Dave the Diver beginner tutorial: controls, basic mechanics, money-making tips, and mistakes to avoid">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🐟</span>
+      <span>Dave the Diver Guide</span>
+    </a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="main-quest.html">Main Quest</a></li>
+      <li><a href="side-quest.html">Side Quests</a></li>
+      <li><a href="fish-guide.html">Fish Guide</a></li>
+      <li><a href="items-guide.html">Items</a></li>
+      <li><a href="restaurant.html">Restaurant</a></li>
+      <li><a href="beginner.html">Beginner</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search guides, fish, items…" autocomplete="off">
+        <div class="search-results-dropdown" id="searchDropdown"></div>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1>🎓 Beginner's Essential Guide</h1>
+    <p>From zero to Blue Hole expert — controls, basics, money tips, and pitfalls to avoid</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="toc-layout">
+
+    <aside class="toc-sidebar">
+      <h4>📑 Quick Nav</h4>
+      <a href="#controls">Controls</a>
+      <a href="#basics">Basic Mechanics</a>
+      <a href="#first-day">First Day Walkthrough</a>
+      <a href="#money">Fast Money Tips</a>
+      <a href="#pitfalls">Mistakes to Avoid</a>
+      <a href="#tips">Advanced Tips</a>
+    </aside>
+
+    <div class="toc-content">
+
+      <article class="article" id="controls">
+        <h2>🎮 Controls Reference</h2>
+
+        <h3>Underwater Controls</h3>
+        <table>
+          <thead><tr><th>Action</th><th>Keyboard/Mouse</th><th>Controller</th></tr></thead>
+          <tbody>
+            <tr><td>Move</td><td>WASD / Arrow Keys</td><td>Left Stick</td></tr>
+            <tr><td>Aim</td><td>Mouse Move</td><td>Right Stick</td></tr>
+            <tr><td>Attack / Harpoon</td><td>Left Click</td><td>RT / R2</td></tr>
+            <tr><td>Use Tool</td><td>Right Click</td><td>LT / L2</td></tr>
+            <tr><td>Interact / Pick Up</td><td>E / F</td><td>A / X</td></tr>
+            <tr><td>Switch Tool</td><td>1-4 Keys / Scroll Wheel</td><td>D-Pad</td></tr>
+            <tr><td>Booster Dash</td><td>Shift</td><td>LB / L1</td></tr>
+            <tr><td>Open Backpack</td><td>Tab / I</td><td>Select / Touchpad</td></tr>
+            <tr><td>Ascend / Descend</td><td>Space / Ctrl</td><td>RB+Up / RB+Down</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Sushi Bar Controls</h3>
+        <table>
+          <thead><tr><th>Action</th><th>Keyboard/Mouse</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Pour Tea</td><td>Left-click guest</td><td>Serve tea to each table first when opening</td></tr>
+            <tr><td>Serve Dish</td><td>Click sushi, drag to table</td><td>Bancho places finished dishes on the counter</td></tr>
+            <tr><td>Collect Payment</td><td>Click gold on table</td><td>Guests leave payment after eating</td></tr>
+            <tr><td>Clear Table</td><td>Click dirty dishes</td><td>Clean tables boost rating</td></tr>
+            <tr><td>Pour Drinks</td><td>Click drink bar then guest</td><td>Boosts per-customer spending</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="article" id="basics" style="margin-top:28px;">
+        <h2>🌊 Basic Mechanics</h2>
+
+        <h3>Game Loop</h3>
+        <p>Dave the Diver revolves around two core activities that alternate each day:</p>
+        <div class="card-grid cols-2">
+          <div class="card">
+            <h3 class="card-title">☀️ Day: Dive & Fish</h3>
+            <ul style="font-size:14px;color:#334155;">
+              <li>Dive into the Blue Hole to catch fish and gather resources</li>
+              <li>Complete main and side quests</li>
+              <li>Explore new areas and caves</li>
+              <li>Manage oxygen and backpack capacity</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="card-title">🌙 Night: Run Sushi Bar</h3>
+            <ul style="font-size:14px;color:#334155;">
+              <li>Make sushi from the day's catch</li>
+              <li>Serve customers and earn gold</li>
+              <li>Research new recipes</li>
+              <li>Upgrade shop and equipment</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Diving Basics</h3>
+        <ul>
+          <li><strong>Oxygen is your core resource:</strong> The starting tank supports about 2-3 minutes of diving. Running out forces you to surface and lose part of your haul</li>
+          <li><strong>Backpack has weight limits:</strong> Different fish take different amounts of space. Prioritize keeping high-value fish</li>
+          <li><strong>Dangerous creatures:</strong> Sharks, jellyfish, and large squid will attack. Keep your distance or challenge only when properly equipped</li>
+          <li><strong>Seafloor terrain:</strong> Check caves, crevices, and seagrass areas — they often hide rare creatures or quest items</li>
+        </ul>
+
+        <h3>Sushi Bar Basics</h3>
+        <ul>
+          <li><strong>Menu setup:</strong> Set the menu before opening each day, assigning caught fish to different sushi dishes</li>
+          <li><strong>Serving speed:</strong> Depends on kitchen level and chef skill</li>
+          <li><strong>Shop rating:</strong> Higher rating = more customers and more frequent VIP visits</li>
+          <li><strong>Income calculation:</strong> Net profit = revenue minus ingredient costs</li>
+        </ul>
+      </article>
+
+      <article class="article" id="first-day" style="margin-top:28px;">
+        <h2>📅 First Day Step-by-Step</h2>
+
+        <div class="tip-box info">
+          <strong>💡 Day 1 Goal:</strong> Get comfortable with basic controls, catch at least 5-8 fish, complete your first sushi bar opening, and earn 1000G+.
+        </div>
+
+        <h3>Step 1: Tutorial (about 5 min)</h3>
+        <p>Follow Coban's guidance into the Blue Hole shallow area. The system gradually teaches movement, aiming, and harpoon use. Pay attention and don't skip the tutorial.</p>
+
+        <h3>Step 2: First Free Dive (about 3-5 min)</h3>
+        <p>After the tutorial, begin free diving. With limited oxygen on day one, here's the recommended route:</p>
+        <ol>
+          <li>Start in the coral area catching <strong>Clownfish</strong> and <strong>Butterflyfish</strong> (easiest catches)</li>
+          <li>Then check seagrass for <strong>Seahorses</strong> (hidden in grass, look carefully)</li>
+          <li>If you still have oxygen, search for <strong>Red Snapper</strong> (sandy bottom areas)</li>
+          <li>Begin surfacing when oxygen reaches about 20%</li>
+        </ol>
+
+        <h3>Step 3: First Sushi Bar Opening (about 5 min)</h3>
+        <p>Back at the sushi bar:</p>
+        <ol>
+          <li>Give your catch to Bancho</li>
+          <li>Bancho prepares basic sushi (Red Snapper Sushi is the most profitable option)</li>
+          <li>After opening: pour tea → wait for dishes → serve → collect payment</li>
+          <li>Day 1 has few customers (2-3 tables), so it's easy to manage</li>
+        </ol>
+
+        <h3>Step 4: Spending Your First Earnings</h3>
+        <p>After day one, you'll have about 1000-1500G. Prioritize these purchases:</p>
+        <ol>
+          <li><strong>Harpoon damage upgrade (top priority!)</strong> — about 500G</li>
+          <li>Oxygen tank upgrade — about 400G</li>
+          <li>Save the rest as working capital</li>
+        </ol>
+      </article>
+
+      <article class="article" id="money" style="margin-top:28px;">
+        <h2>💰 Fast Money-Making Tips</h2>
+
+        <h3>Early Game (Ch.1-2) Strategy</h3>
+        <ol>
+          <li><strong>Upgrade harpoon first:</strong> Once you can catch medium fish, per-fish value jumps from 60-120G to 200-500G</li>
+          <li><strong>Night dive for squid:</strong> Squid swarms appear at night — net 5-8 at once, earning 600-1000G per trip</li>
+          <li><strong>Red Snapper + Salmon reliable route:</strong> Both are common during the day with good prices — your "salary fish" in early game</li>
+        </ol>
+
+        <h3>Mid Game (Ch.3) Strategy</h3>
+        <ol>
+          <li><strong>Tuna is the money tree:</strong> One tuna makes 2-3 sushi servings at 500-750G each — the core mid-game income source</li>
+          <li><strong>Farm self-sufficiency:</strong> Grow your own rice and nori — cuts ingredient costs by 50%</li>
+          <li><strong>Hire Elnino:</strong> His advanced recipes sell for far more than basic dishes</li>
+        </ol>
+
+        <div class="tip-box tip">
+          <strong>✅ Core Profit Formula</strong>
+          Profit = Dish Price × Customer Count − Ingredient Costs − Staff Wages<br>
+          To maximize: raise dish prices (R&D) + increase customers (raise rating) + reduce costs (farm)
+        </div>
+      </article>
+
+      <article class="article" id="pitfalls" style="margin-top:28px;">
+        <h2>🚫 Mistakes to Avoid</h2>
+
+        <div class="tip-box warning">
+          <strong>❌ Mistake 1: Diving too deep with low oxygen</strong>
+          Continuing deeper when oxygen is low → forced to surface and lose most of your catch.<br>
+          <strong>Fix:</strong> Start returning when oxygen hits 30%. Leave a safety margin.
+        </div>
+
+        <div class="tip-box warning">
+          <strong>❌ Mistake 2: Ignoring the farm</strong>
+          Buying all ingredients from shops → high operating costs, thin profits.<br>
+          <strong>Fix:</strong> Start farming immediately after unlocking in Chapter 2, especially rice.
+        </div>
+
+        <div class="tip-box warning">
+          <strong>❌ Mistake 3: Not upgrading weapons</strong>
+          Struggling to catch large fish with the basic harpoon → capture failures and wasted time.<br>
+          <strong>Fix:</strong> Upgrade the harpoon as your first investment — it's the most important tool.
+        </div>
+
+        <div class="tip-box warning">
+          <strong>❌ Mistake 4: Neglecting staff</strong>
+          Running the bar solo → slow service, poor experience, customers leave.<br>
+          <strong>Fix:</strong> Hire staff when expanding past 5 seats.
+        </div>
+
+        <div class="tip-box warning">
+          <strong>❌ Mistake 5: Poor menu planning</strong>
+          Too many dishes without enough ingredients, or all low-profit dishes.<br>
+          <strong>Fix:</strong> Keep 4-5 dishes, ensure each has abundant ingredients, and mix high and low profit items.
+        </div>
+      </article>
+
+      <article class="article" id="tips" style="margin-top:28px;">
+        <h2>🚀 Advanced Tips</h2>
+
+        <h3>Efficient Fishing</h3>
+        <ul>
+          <li><strong>Lead your shots:</strong> The harpoon has travel time — aim slightly ahead of the fish's movement</li>
+          <li><strong>Net schooling fish:</strong> Squid, Glowing Jellyfish Swarms — one net catches multiple at once</li>
+          <li><strong>Sedate before capture:</strong> Use tranquilizer on large dangerous fish, then capture safely</li>
+          <li><strong>Use terrain:</strong> Corner fish against walls or rocks to limit their escape routes</li>
+        </ul>
+
+        <h3>Restaurant Efficiency</h3>
+        <ul>
+          <li><strong>Stock up in advance:</strong> Don't dive every single day — occasionally stockpile 2-3 days' worth</li>
+          <li><strong>Watch the weather:</strong> Stormy days prevent diving — stock up beforehand</li>
+          <li><strong>VIP first:</strong> VIPs spend more and their reviews matter more — prioritize them</li>
+          <li><strong>Rotate your dives:</strong> Day for regular fish, night for special species — alternate strategically</li>
+        </ul>
+
+        <div class="tip-box tip">
+          <strong>✅ Ultimate Advice</strong>
+          The rhythm of this game is "slow is fast" — don't rush the main story. Take time to upgrade gear, accumulate funds, and fill your guide. Better equipment makes later chapters much smoother. Enjoy the journey of diving, fishing, and running your sushi bar!
+        </div>
+      </article>
+
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Dave the Diver Strategy Guide | Fan-made guide, for reference only</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fish Guide — Dave the Diver Strategy Guide</title>
+  <meta name="description" content="Dave the Diver complete fish guide: 35 species with depth, location, time, price and capture tips">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🐟</span>
+      <span>Dave the Diver Guide</span>
+    </a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="main-quest.html">Main Quest</a></li>
+      <li><a href="side-quest.html">Side Quests</a></li>
+      <li><a href="fish-guide.html">Fish Guide</a></li>
+      <li><a href="items-guide.html">Items</a></li>
+      <li><a href="restaurant.html">Restaurant</a></li>
+      <li><a href="beginner.html">Beginner</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search guides, fish, items…" autocomplete="off">
+        <div class="search-results-dropdown" id="searchDropdown"></div>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1>🐠 Complete Fish Guide</h1>
+    <p>35 species with depth, location, time, price, and capture tips</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <section class="section">
+    <div class="filter-bar">
+      <select id="filterZone" onchange="filterFish()">
+        <option value="">🌊 All Zones</option>
+        <option value="Shallow">Shallow (0-50m)</option>
+        <option value="Mid">Mid (50-130m)</option>
+        <option value="Deep">Deep (130-250m)</option>
+        <option value="Special">Special Areas</option>
+      </select>
+      <select id="filterTime" onchange="filterFish()">
+        <option value="">🕐 All Times</option>
+        <option value="Day">Day</option>
+        <option value="Night">Night</option>
+        <option value="All Day">All Day</option>
+      </select>
+      <input type="text" id="filterSearch" placeholder="🔍 Search fish by name…" oninput="filterFish()">
+    </div>
+
+    <div class="guide-grid" id="fishContainer">
+      <!-- JS-generated -->
+    </div>
+  </section>
+
+  <!-- Zone Quick Reference -->
+  <section class="section">
+    <h2 class="section-title">📊 Fish by Zone — Quick Reference</h2>
+    <div class="card-grid cols-3">
+      <div class="card">
+        <h3 class="card-title">🌿 Shallow (0-50m)</h3>
+        <ul style="font-size:14px;color:#334155;line-height:2;list-style:none;padding:0;">
+          <li>🐟 Clownfish — 80G</li>
+          <li>🐟 Blue Tang — 120G</li>
+          <li>🐟 Butterflyfish — 60G</li>
+          <li>🐟 Parrotfish — 100G</li>
+          <li>🐟 Pufferfish — 150G</li>
+          <li>🐟 Seahorse — 200G</li>
+          <li>🐟 Octopus — 180G</li>
+          <li>🐟 Squid — 130G</li>
+          <li>🦔 Sea Urchin — 40G</li>
+          <li>🌿 Sea Grape — 50G</li>
+          <li>🐟 Red Snapper — 160G</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="card-title">🌊 Mid (50-130m)</h3>
+        <ul style="font-size:14px;color:#334155;line-height:2;list-style:none;padding:0;">
+          <li>🐟 Salmon — 220G</li>
+          <li>🐟 Tuna — 500G</li>
+          <li>🐟 Marlin — 650G</li>
+          <li>🐟 Oarfish — 800G</li>
+          <li>🪼 Jellyfish — 90G</li>
+          <li>🐢 Sea Turtle — 300G (photo)</li>
+          <li>🐟 Mahi-mahi — 280G</li>
+          <li>🐟 Grouper — 350G</li>
+          <li>🐟 Humphead Wrasse — 400G</li>
+          <li>🐟 Garden Eel — 200G</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="card-title">🌑 Deep (130-250m)</h3>
+        <ul style="font-size:14px;color:#334155;line-height:2;list-style:none;padding:0;">
+          <li>🐟 Anglerfish — 900G</li>
+          <li>🦑 Giant Squid — 1200G</li>
+          <li>🦈 Deep-sea Shark — 1500G</li>
+          <li>🦈 Hammerhead Shark — 1100G</li>
+          <li>🐋 Whale Shark — 2000G (photo)</li>
+          <li>🐟 Lanternfish — 250G</li>
+          <li>🐟 Deep-sea Cod — 380G</li>
+          <li>🐟 Moray Eel — 420G</li>
+          <li>🦑 Vampire Squid — 700G</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rare Fish Details -->
+  <section class="section">
+    <h2 class="section-title">💎 Rare Fish Capture Details</h2>
+
+    <article class="article">
+      <h3>Oarfish — 800G</h3>
+      <p>One of the rarest fish in mid waters, appears only at night. Its body is extremely long (up to 5m+), requiring 4-5 consecutive hits to capture. It swims in a wave-like motion — the best attack window is when it turns. Use an advanced harpoon gun + booster for pursuit.</p>
+
+      <h3>Giant Squid — 1200G</h3>
+      <p>A legendary deep-sea creature found at 150-250m depth, only at night. Extremely difficult to capture: it has numerous tentacles and will actively attack. Bring at least 3 Med Kits. Use an advanced harpoon gun to attack tentacles one by one, then target the head once tentacles retract. Expect about 15 effective hits.</p>
+
+      <h3>Sea Dragon — 1800G (Legendary)</h3>
+      <p>Requires 80%+ fish guide completion to appear in the deep hydrothermal vents. Night only, approximately 30% spawn chance. The Sea Dragon is one of the hardest creatures to find — but also the most valuable collection target. You can photograph it to complete the guide entry without capturing.</p>
+    </article>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Dave the Diver Strategy Guide | Fan-made guide, for reference only</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

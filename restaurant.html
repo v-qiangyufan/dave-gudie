@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Management — Dave the Diver Strategy Guide</title>
+  <meta name="description" content="Dave the Diver sushi restaurant management guide: staff hiring, menu combos, farm tips, profit maximization">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🐟</span>
+      <span>Dave the Diver Guide</span>
+    </a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="main-quest.html">Main Quest</a></li>
+      <li><a href="side-quest.html">Side Quests</a></li>
+      <li><a href="fish-guide.html">Fish Guide</a></li>
+      <li><a href="items-guide.html">Items</a></li>
+      <li><a href="restaurant.html">Restaurant</a></li>
+      <li><a href="beginner.html">Beginner</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search guides, fish, items…" autocomplete="off">
+        <div class="search-results-dropdown" id="searchDropdown"></div>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1>🍣 Restaurant Management Guide</h1>
+    <p>From unknown eatery to Michelin star — staff, menu, farm, and profit maximization</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="toc-layout">
+
+    <aside class="toc-sidebar">
+      <h4>📑 Contents</h4>
+      <a href="#staff">Staff Hiring Guide</a>
+      <a href="#menu">Menu Strategy</a>
+      <a href="#farm">Farm Management</a>
+      <a href="#upgrade">Shop Upgrade Path</a>
+      <a href="#strategy">Daily Operation Flow</a>
+    </aside>
+
+    <div class="toc-content">
+
+      <article class="article" id="staff">
+        <h2>👥 Staff Hiring Guide</h2>
+
+        <h3>Staff List & Ratings</h3>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead>
+              <tr><th>Staff</th><th>Role</th><th>Core Skill</th><th>Unlock Condition</th><th>Rating</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Bancho</strong></td><td>Chef</td><td>Basic sushi preparation</td><td>Starting staff</td><td>⭐⭐⭐</td></tr>
+              <tr><td><strong>Elnino</strong></td><td>Chef</td><td>Advanced cuisine & special recipe R&D</td><td>Complete Ch.3 quest</td><td>⭐⭐⭐⭐⭐</td></tr>
+              <tr><td><strong>Maki</strong></td><td>Server</td><td>Fast serving</td><td>Starting staff</td><td>⭐⭐⭐</td></tr>
+              <tr><td><strong>Dmitri</strong></td><td>Server</td><td>VIP guest service</td><td>Shop rating 4 stars</td><td>⭐⭐⭐⭐</td></tr>
+              <tr><td><strong>Sato</strong></td><td>Chef</td><td>Pufferfish cuisine specialist</td><td>Complete Pufferfish quest chain</td><td>⭐⭐⭐⭐⭐</td></tr>
+              <tr><td><strong>Sean</strong></td><td>All-rounder</td><td>Can work as chef or server</td><td>Complete side quest</td><td>⭐⭐⭐⭐</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Best Staff Combinations</h3>
+
+        <div class="tip-box tip">
+          <strong>✅ Early Game (Ch.1-2):</strong>
+          Bancho (Chef) + Maki (Server)<br>
+          Basic setup, handles 1-3 tables of customers adequately.
+        </div>
+
+        <div class="tip-box info">
+          <strong>💡 Mid Game (Ch.3):</strong>
+          Elnino (Chef) + Dmitri (Server)<br>
+          Elnino develops advanced recipes, Dmitri handles VIP guests — the golden combo!
+        </div>
+
+        <div class="tip-box boss">
+          <strong>🔥 Late Game (Ch.4-5):</strong>
+          Elnino + Sato (dual chefs) + Dmitri (server) + Sean (backup)<br>
+          Dual chefs handle peak hours, Dmitri covers VIPs, Sean fills any gaps.
+        </div>
+
+        <h3>Staff Upgrade Priority</h3>
+        <ol>
+          <li><strong>1st priority:</strong> Elnino — unlocking advanced recipes is the key to raising income</li>
+          <li><strong>2nd priority:</strong> Dmitri — VIP customers spend 2-3x more than regular ones</li>
+          <li><strong>3rd priority:</strong> Sato — Pufferfish dishes are among the most profitable in the game</li>
+          <li><strong>4th priority:</strong> Sean — backup for staff fatigue and special events</li>
+        </ol>
+      </article>
+
+      <article class="article" id="menu" style="margin-top:28px;">
+        <h2>📋 Menu Strategy</h2>
+
+        <h3>Menu Design Principles</h3>
+        <p>A good menu should include these four dish types:</p>
+        <ol>
+          <li><strong>High-profit dishes (1-2):</strong> e.g., Fatty Tuna Belly, Pufferfish Sashimi — maximize per-customer revenue</li>
+          <li><strong>Popular dishes (1-2):</strong> e.g., Salmon Sushi, Tuna Sushi — ensure customer satisfaction</li>
+          <li><strong>Steady dish (1):</strong> e.g., Red Snapper Sushi — reliable ingredient supply, never out of stock</li>
+          <li><strong>Signature dish (1):</strong> e.g., Anglerfish Hot Pot — attracts special guests, boosts ratings</li>
+        </ol>
+
+        <h3>Recommended Menus by Stage</h3>
+        <table>
+          <thead><tr><th>Stage</th><th>Recommended Menu</th><th>Est. Daily Income</th></tr></thead>
+          <tbody>
+            <tr><td>Ch.1</td><td>Red Snapper Sushi x3, Salmon Sushi x2</td><td>2000-3000G</td></tr>
+            <tr><td>Ch.2</td><td>Salmon Sushi x2, Tuna Sushi x2, Grouper Sashimi x1</td><td>4000-6000G</td></tr>
+            <tr><td>Ch.3</td><td>Tuna Sushi x2, Grouper Sashimi x2, Fatty Tuna Belly x1</td><td>6000-9000G</td></tr>
+            <tr><td>Ch.4</td><td>Fatty Tuna Belly x2, Pufferfish Sashimi x1, Marlin Sashimi x1, Kaisendon x1</td><td>10000-15000G</td></tr>
+            <tr><td>Ch.5</td><td>Anglerfish Hot Pot x2, Pufferfish Sashimi x1, Fatty Tuna Belly x1, Kaisendon x1</td><td>15000-20000G</td></tr>
+          </tbody>
+        </table>
+
+        <div class="tip-box tip">
+          <strong>✅ Pricing Tip</strong>
+          Prices can be adjusted between 80%-120% of base price. Raise popular dishes to 110-120%, keep others at 100%. Too high = dissatisfied customers. Too low = thin profits.
+        </div>
+      </article>
+
+      <article class="article" id="farm" style="margin-top:28px;">
+        <h2>🌾 Farm Management</h2>
+
+        <h3>Farm Unlock</h3>
+        <p>After completing the Beluga quest line in Chapter 2, the farm system automatically unlocks. The farm is located behind the sushi bar, starting with 2 planting plots.</p>
+
+        <h3>Planting Priority</h3>
+        <table>
+          <thead><tr><th>Priority</th><th>Crop</th><th>Use</th><th>Growth Time</th></tr></thead>
+          <tbody>
+            <tr><td>⭐⭐⭐⭐⭐</td><td><strong>Rice</strong></td><td>Makes sushi rice (base of all sushi)</td><td>3 days</td></tr>
+            <tr><td>⭐⭐⭐⭐</td><td><strong>Nori (Seaweed)</strong></td><td>Essential for rolls & gunkan</td><td>2 days</td></tr>
+            <tr><td>⭐⭐⭐⭐</td><td><strong>Wasabi</strong></td><td>Boosts sushi ratings</td><td>2 days</td></tr>
+            <tr><td>⭐⭐⭐</td><td><strong>Soy Ingredients</strong></td><td>Basic seasoning</td><td>1 day</td></tr>
+            <tr><td>⭐⭐⭐</td><td><strong>Vegetables</strong></td><td>Side ingredients for select recipes</td><td>1 day</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Farm Upgrade Path</h3>
+        <ol>
+          <li>Expand from 2 to 4 plots first (costs gold + specific materials)</li>
+          <li>Then unlock auto-watering (saves daily operation time)</li>
+          <li>Finally expand to 6 plots (requires completing Coral Restoration side quest)</li>
+        </ol>
+
+        <div class="tip-box tip">
+          <strong>✅ Max Farm Profit</strong>
+          Rice can be harvested continuously without replanting. Other crops need re-seeding each harvest. Keep 2 plots for rice (long-term) and the rest for nori and wasabi (short-term high turnover).
+        </div>
+      </article>
+
+      <article class="article" id="upgrade" style="margin-top:28px;">
+        <h2>🏪 Shop Upgrade Path</h2>
+        <table>
+          <thead><tr><th>Upgrade</th><th>Effect</th><th>Best Timing</th><th>Approx. Cost</th></tr></thead>
+          <tbody>
+            <tr><td>Expand Floor</td><td>More seats (3→5→8→12)</td><td>Whenever you have enough gold</td><td>1000→3000→8000→15000G</td></tr>
+            <tr><td>Upgrade Kitchen</td><td>Faster cooking speed</td><td>Before hiring a second chef</td><td>3000G</td></tr>
+            <tr><td>Renovate Interior</td><td>Higher customer satisfaction</td><td>When pushing for 4-star rating</td><td>5000G</td></tr>
+            <tr><td>Add Drink Bar</td><td>Boosts per-customer spending</td><td>After menu stabilizes</td><td>4000G</td></tr>
+            <tr><td>Takeout Window</td><td>Extra income stream</td><td>Late game when funds are abundant</td><td>10000G</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="article" id="strategy" style="margin-top:28px;">
+        <h2>📅 Optimal Daily Operation Flow</h2>
+        <ol>
+          <li><strong>Morning:</strong> Check farm → Harvest mature crops → Replant</li>
+          <li><strong>Late Morning:</strong> Dive at the Blue Hole (prioritize fish needed for the menu)</li>
+          <li><strong>Afternoon:</strong> Return to sushi bar → Set menu with Bancho → Restock seasonings</li>
+          <li><strong>Evening:</strong> Open sushi bar → Manage serving pace → Focus on VIP guests</li>
+          <li><strong>Night:</strong> Settle income → Check staff condition → Consider night dive (some fish are night-only)</li>
+        </ol>
+
+        <div class="tip-box warning">
+          <strong>⚠️ Common Management Mistakes</strong>
+          1. Too many menu items with insufficient ingredients → sold-out dishes, unhappy customers<br>
+          2. Only focusing on high-profit dishes, ignoring popularity → some guests only order popular items<br>
+          3. Neglecting the farm → buying all ingredients from shops is too expensive<br>
+          4. Running the restaurant with tired staff → slower service, dropping ratings
+        </div>
+      </article>
+
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Dave the Diver Strategy Guide | Fan-made guide, for reference only</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
